@@ -5,3 +5,4 @@ SQLAlchemy
 Flask-Login
 Flask-WTF
 Flask-Caching
+gunnicorn
